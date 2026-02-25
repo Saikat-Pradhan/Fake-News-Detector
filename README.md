@@ -1,9 +1,11 @@
 # 📰 Fake News Detection System  
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
-![Machine Learning](https://img.shields.io/badge/Machine%20Learning-102230?style=for-the-badge&logo=scikitlearn&logoColor=orange)
-![NLP](https://img.shields.io/badge/NLP-Natural%20Language%20Processing-blueviolet?style=for-the-badge)
+![Python](https://img.shields.io/badge/Python-3.12-blue?logo=python)
+![Streamlit](https://img.shields.io/badge/Streamlit-WebApp-red?logo=streamlit)
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-ML-orange?logo=scikitlearn)
+![NLP](https://img.shields.io/badge/NLP-Text%20Processing-green)
+![Machine Learning](https://img.shields.io/badge/Machine-Learning-yellow)
+![TF-IDF](https://img.shields.io/badge/Vectorizer-TF--IDF-purple)
 
 A smart Machine Learning–based web application that detects whether a news article is Real or Fake using Natural Language Processing and ensemble learning techniques. The app analyzes user-input news text and provides an instant prediction with confidence score.
 
